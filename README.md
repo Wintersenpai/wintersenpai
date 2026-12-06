@@ -36,6 +36,9 @@ struct Wintersenpai {
 <img src="https://raw.githubusercontent.com/Wintersenpai/Wintersenpai/output/github-contribution-grid-snake.svg" />
 </p>
 
+![profile views](https://komarev.com/ghpvc/?username=Wintersenpai&style=flat-square&color=purple)
+![isyarat](https://github-profile-trophy.vercel.app/?username=Wintersenpai&theme=tokyonight&row=1&column=6)
+
 <p align="center"><i>"I don't chase benchmarks. I build the tools that beat them."</i></p>
 
 ![footer](https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=footer)
