@@ -8,25 +8,32 @@
   </a>
 </p>
 
+<!-- PROFILE VIEWS & SOCIALS -->
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=Wintersenpai&color=8b5cf6&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile Views" />
-  <img src="https://img.shields.io/github/followers/Wintersenpai?color=3b82f6&style=for-the-badge&label=FOLLOWERS" alt="Followers" />
-  <img src="https://img.shields.io/github/stars/Wintersenpai?color=ec4899&style=for-the-badge&label=TOTAL+STARS" alt="Total Stars" />
 </p>
 
-<!-- SOCIALS & COMMUNITY -->
 <p align="center">
-  <a href="https://t.me/Wintersenpai">
+  <a href="https://t.me/seekor_winter">
     <img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" />
   </a>
-  <a href="https://xdaforums.com/">
-    <img src="https://img.shields.io/badge/XDA_Developers-EA7100?style=for-the-badge&logo=xdadevelopers&logoColor=white" alt="XDA" />
+  <a href="https://whatsapp.com/channel/0029VaxR0R1DJ6GtaQl0Rm2h">
+    <img src="https://img.shields.io/badge/WhatsApp_Channel-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" />
   </a>
-  <a href="https://discord.com/">
+  <a href="https://discord.gg/uufpWPvWD">
     <img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" />
   </a>
-  <a href="https://youtube.com/">
+  <a href="https://youtube.com/@wintersenpai">
     <img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" />
+  </a>
+  <a href="https://www.tiktok.com/@winterxsenpai">
+    <img src="https://img.shields.io/badge/TikTok-000000?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok" />
+  </a>
+  <a href="https://pin.it/ZIrxYmQN0">
+    <img src="https://img.shields.io/badge/Pinterest-E60023?style=for-the-badge&logo=pinterest&logoColor=white" alt="Pinterest" />
+  </a>
+  <a href="https://sociabuzz.com/winterxsenpai">
+    <img src="https://img.shields.io/badge/SociaBuzz-7C3AED?style=for-the-badge&logo=buymeacoffee&logoColor=white" alt="SociaBuzz" />
   </a>
 </p>
 
@@ -62,6 +69,7 @@ Uptime : 24/7 ONLINE
 
 <br>
 
+<!-- CUSTOM SVG TERMINAL -->
 <p align="center">
   <img src="https://raw.githubusercontent.com/Wintersenpai/Wintersenpai/main/assets/gachor-terminal.svg" width="90%" alt="Gachor Terminal" />
 </p>
@@ -88,43 +96,8 @@ struct Wintersenpai {
   <img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnu-bash&logoColor=white" />
   <img src="https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white" />
   <img src="https://img.shields.io/badge/Magisk-00B0FF?style=for-the-badge&logo=android&logoColor=white" />
-  <img src="https://img.shields.io/badge/KernelSU-1E1E2E?style=for-the-badge&logo=linux&logoColor=white" />
   <img src="https://img.shields.io/badge/Termux-000000?style=for-the-badge&logo=gnu-bash&logoColor=white" />
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-</p>
-
----
-
-### `> cat featured_projects.md`
-
-<!-- DYNAMIC REPO PINS -->
-<p align="center">
-  <a href="https://github.com/Wintersenpai/Module-BoostGachor">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Wintersenpai&repo=Module-BoostGachor&theme=tokyonight&hide_border=true" width="49%" alt="Module-BoostGachor" />
-  </a>
-  <a href="https://github.com/Wintersenpai/HeliosThermalKiller">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Wintersenpai&repo=HeliosThermalKiller&theme=tokyonight&hide_border=true" width="49%" alt="HeliosThermalKiller" />
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/Wintersenpai/Optimize-Renderer">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Wintersenpai&repo=Optimize-Renderer&theme=tokyonight&hide_border=true" width="49%" alt="Optimize-Renderer" />
-  </a>
-  <a href="https://github.com/Wintersenpai/recreate-Reyamf-project">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Wintersenpai&repo=recreate-Reyamf-project&theme=tokyonight&hide_border=true" width="49%" alt="recreate-Reyamf-project" />
-  </a>
-</p>
-
----
-
-### `> achievements --list`
-
-<!-- GITHUB TROPHIES -->
-<p align="center">
-  <a href="https://github.com/ryo-ma/github-profile-trophy">
-    <img src="https://github-profile-trophy.vercel.app/?username=Wintersenpai&theme=tokyonight&no-frame=true&no-bg=true&column=7&margin-w=10" width="95%" alt="GitHub Trophies" />
-  </a>
 </p>
 
 ---
@@ -141,9 +114,8 @@ struct Wintersenpai {
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Wintersenpai&theme=tokyonight" height="175" alt="Top Languages" />
 </p>
 
-<!-- WAKATIME CODING STATS (Ganti @Wintersenpai dengan username WakaTime kamu jika sudah connect) -->
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/wakatime?username=Wintersenpai&theme=tokyonight&hide_border=true&layout=compact" width="65%" alt="WakaTime Stats" />
+  <img src="https://github-readme-stats.vercel.app/api/wakatime?username=Wintersenpai&theme=tokyonight&hide_border=true&layout=compact" alt="WakaTime Stats" />
 </p>
 
 <br>
@@ -161,25 +133,12 @@ struct Wintersenpai {
   </picture>
 </p>
 
----
-
-### `> spotify --now-playing`
-
-<!-- SPOTIFY NOW PLAYING (Setup dulu di https://novatorem.vercel.app atau https://spotify-github-profile.kittinanx.com lalu ganti link di bawah) -->
-<p align="center">
-  <a href="https://open.spotify.com/">
-    <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=Wintersenpai&cover_image=true&theme=novatorem&show_offline=true&background_color=1a1b27&interchange=true&bar_color=a855f7&bar_color_cover=false" alt="Spotify Now Playing" />
-  </a>
-</p>
-
 <br>
 
-<!-- RANDOM DEV QUOTE -->
+<!-- DEV QUOTE & FOOTER -->
 <p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" width="80%" alt="Random Dev Quote" />
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Dev Quote" />
 </p>
-
-<br>
 
 <div align="center">
   <h3>🎮 PRESS START 🎮</h3>
