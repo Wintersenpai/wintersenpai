@@ -6,6 +6,16 @@
 <img src="https://raw.githubusercontent.com/Wintersenpai/Wintersenpai/main/assets/gachor-terminal.svg" width="90%" />
 </p>
 
+<pre align="center">
+wintersenpai@gachoros
+─────────────────────
+Role: Sultan Kernel
+Focus: Android / Kernel / Gaming
+Stack: Magisk, KernelSU, GachorOS
+Status: GG - NO LAG
+Uptime: 24/7 ONLINE
+</pre>
+
 <p align="center">
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Wintersenpai&theme=tokyonight" width="48%" />
 </p>
