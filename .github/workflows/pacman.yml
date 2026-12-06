@@ -1,4 +1,4 @@
-name: Generate Pacman
+name: Generate Games
 
 on:
   schedule:
@@ -10,13 +10,25 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+
+      # 1. PAC-MAN
       - uses: abozanona/pacman-contribution-graph@main
         with:
           github_user_name: Wintersenpai
+
+      # 2. BOMBERMAN
+      - uses: iamRooney/contrib-blaster@main
+        with:
+          login: Wintersenpai
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          animation: bomberman
+          output: bomberman-contribution-graph.svg
+          output-path: dist
+
+      # 3. UPLOAD DUA-DUANYA SEKALIGUS
       - uses: crazy-max/ghaction-github-pages@v4
         with:
           target_branch: output
           build_dir: dist
-          keep_files: true
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
