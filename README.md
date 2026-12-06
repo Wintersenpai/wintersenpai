@@ -39,7 +39,7 @@ struct Wintersenpai {
 <p align="center">
 <img src="https://komarev.com/ghpvc/?username=Wintersenpai&color=blueviolet&style=flat-square" />
 </p>
-![footer](https://capsule-render.vercel.app/api?type=waving&color=0:6A00F4,100:00D4FF&height=200&section=footer)
+[footer](https://capsule-render.vercel.app/api?type=waving&color=0:6A00F4,100:00D4FF&height=200&section=footer)
 
 ![isyarat](https://github-profile-trophy.vercel.app/?username=Wintersenpai&theme=tokyonight&row=1&column=6&margin-w=15)
 <p align="center"><i>"I don't chase benchmarks. I build the tools that beat them."</i></p>
