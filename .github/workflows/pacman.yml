@@ -8,26 +8,11 @@ on:
 jobs:
   build:
     runs-on: ubuntu-latest
-    name: Generate Pacman + Bomberman
     steps:
       - uses: actions/checkout@v4
-
       - uses: abozanona/pacman-contribution-graph@main
         with:
           github_user_name: Wintersenpai
-          game: pacman
-          outputs: |
-            dist/pacman-contribution-graph.svg
-            dist/pacman-contribution-graph-dark.svg
-
-      - uses: abozanona/pacman-contribution-graph@main
-        with:
-          github_user_name: Wintersenpai
-          game: bomberman
-          outputs: |
-            dist/bomberman-contribution-graph.svg
-            dist/bomberman-contribution-graph-dark.svg
-
       - uses: crazy-max/ghaction-github-pages@v4
         with:
           target_branch: output
