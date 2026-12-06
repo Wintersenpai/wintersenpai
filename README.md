@@ -76,3 +76,13 @@ struct Wintersenpai {
 <p align="center"><i>"I don't chase benchmarks. I build the tools that beat them."</i></p>
 
 ![footer](https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=20,11,6&height=200&section=footer)
+
+<div align="center">
+<h2>🎮 PRESS START 🎮</h2>
+<a href="https://github.com/Wintersenpai/Module-BoostGachor">
+<img src="https://img.shields.io/badge/PRESS%20START%20TO%20BOOST-FF0000?style=for-the-badge&logo=nintendo&logoColor=white" />
+</a>
+<br>
+<i>© 2026 GACHOR INDUSTRIES - CUMA GUE YANG PUNYA</i>
+</div>
+
