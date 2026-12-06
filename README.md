@@ -4,7 +4,7 @@
 <img src="https://vercel.app" width="100%" />
 
 <!-- TEKS MENGETIK ANIMASI (URL AMAN DARI ERROR PROXY) -->
-<img src="https://demolab.com" alt="Typing SVG" />
+<img src="./typing.svg" alt="Futuristic Typing" />
 
 <br/>
 
