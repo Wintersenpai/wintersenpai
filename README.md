@@ -1,11 +1,16 @@
+```text
+ __      __.__              
+/  \    /  \__| ____   ____  
+\   \/\/   /  |/    \_/ __ \ 
+ \        /|  |   |  \  ___/ 
+  \__/\  / |__|___|  /\___  >
+       \/          \/     \/ 
+  [ Android Modder • System Tweaker ]
+```
+
 <div align="center">
 
-<img src="https://vercel.app" width="100%" />
-
 ### `sysfs • magisk modules • shell`
-
-[![Followers](https://shields.io)](https://github.com)
-[![Repos](https://shields.io)](https://github.com)
 
 </div>
 
@@ -45,15 +50,16 @@ impl Wintersenpai {
 
 ### `> ls ~/arsenal`
 
-<div align="center">
-
-**Languages & Scripting**  
-<img src="https://skillicons.dev" />
-
-**Platform & Tools**  
-<img src="https://skillicons.dev" />
-
-</div>
+```bash
+├── languages/
+│   ├── Shell / Bash
+│   ├── HTML5
+│   └── C / C++
+└── tools/
+    ├── Android Internals & Magisk
+    ├── Linux Environment
+    └── Git & GitHub
+```
 
 ---
 
@@ -66,21 +72,9 @@ impl Wintersenpai {
 
 ---
 
-### `> top --user Wintersenpai`
-
-<div align="center">
-  <img src="https://herokuapp.com" />
-</div>
-
----
-
 ### `> ping wine`
 
-<div align="center">
-
-[![GitHub](https://shields.io)](https://github.com)
-[![Telegram](https://shields.io)](https://t.me/seekor_winter)
-[![Discord](https://shields.io)](https://discord.gg/SSbKgxc9s)
-[![WhatsApp](https://shields.io)](https://whatsapp.com)
-
-</div>
+- **Telegram:** [@seekor_winter](https://t.me/seekor_winter)
+- **Discord:** [Join Server](https://discord.gg/SSbKgxc9s)
+- **TikTok:** [@winterxsenpai](https://tiktok.com)
+- **WhatsApp:** [Official Channel](https://whatsapp.com)
