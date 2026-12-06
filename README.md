@@ -120,7 +120,7 @@ struct Wintersenpai {
 
 <p align="center">
   <a href="https://spotify-github-profile.kittinanx.com/api/view?uid=31nmjbzd2nrxrycghtft5rz5brbm&redirect=true">
-    <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=31nmjbzd2nrxrycghtft5rz5brbm&cover_image=true&theme=novatorem&show_offline=true&background_color=1a1b26&interchange=true&profanity=true&hide_remaster=true&bar_color=a855f7&bar_color_cover=false" alt="spotify-github-profile" />
+    <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=31nmjbzd2nrxrycghtft5rz5brbm&cover_image=true&theme=default&show_offline=true&background_color=7847ff&interchange=true&profanity=true&hide_remaster=true&bar_color=7738ab&bar_color_cover=true">
   </a>
 </p>
 
