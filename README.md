@@ -1,8 +1,21 @@
+```text
+╔══════════════════════════════════════════════════════════════╗
+║                                                              ║
+║   ██╗    ██╗██╗███╗   ██╗███████╗                            ║
+║   ██║    ██║██║████╗  ██║██╔════╝                            ║
+║   ██║ █╗ ██║██║██╔██╗ ██║█████╗                              ║
+║   ██║███╗██║██║██║╚██╗██║██╔══╝                              ║
+║   ╚███╔███╔╝██║██║ ╚████║███████╗                            ║
+║    ╚══╝╚══╝ ╚═╝╚═╝  ╚═══╝╚══════╝                            ║
+║                                                              ║
+║   > Android System Modder • Magisk Tweaker • Shell Scripter  ║
+╚══════════════════════════════════════════════════════════════╝
+```
+
 <div align="center">
 
-![Banner](./banner.svg)
-
-![Typing](./typing.svg)
+**`$ su -c 'echo performance > /sys/devices/system/cpu/cpu0/cpufreq/scaling_governor'`**  
+*`sysfs • thermal tuning • renderer optimization • zero bloat`*
 
 </div>
 
@@ -73,29 +86,9 @@ impl Wintersenpai {
 
 ---
 
-### `> top --user Wintersenpai`
-
-<div align="center">
-  <img src="https://demolab.com" />
-</div>
-
----
-
 ### `> ping wine`
 
-<div align="center">
-
-<a href="https://github.com">
-  <img src="https://shields.io" />
-</a>
-<a href="https://t.me/seekor_winter">
-  <img src="https://shields.io" />
-</a>
-<a href="https://discord.gg/SSbKgxc9s">
-  <img src="https://shields.io" />
-</a>
-<a href="https://whatsapp.com">
-  <img src="https://shields.io" />
-</a>
-
-</div>
+- **Telegram:** [@seekor_winter](https://t.me/seekor_winter)
+- **Discord:** [Join Server](https://discord.gg/SSbKgxc9s)
+- **TikTok:** [@winterxsenpai](https://tiktok.com)
+- **WhatsApp:** [Official Channel](https://whatsapp.com)
