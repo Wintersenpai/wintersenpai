@@ -1,19 +1,14 @@
-<svg xmlns="http://w3.org" width="500" height="45" viewBox="0 0 500 45">
-  <style>
-    .text {
-      font-family: 'Fira Code', 'Courier New', monospace;
-      font-size: 18px;
-      font-weight: bold;
-      fill: #ff2a85;
-    }
-    .line1 { animation: fade1 12s infinite; opacity: 0; }
-    .line2 { animation: fade2 12s infinite; opacity: 0; }
-    .line3 { animation: fade3 12s infinite; opacity: 0; }
-    @keyframes fade1 { 0%, 30% { opacity: 1; } 33%, 100% { opacity: 0; } }
-    @keyframes fade2 { 0%, 33% { opacity: 0; } 36%, 63% { opacity: 1; } 66%, 100% { opacity: 0; } }
-    @keyframes fade3 { 0%, 66% { opacity: 0; } 69%, 96% { opacity: 1; } 100% { opacity: 0; } }
-  </style>
-  <text x="50%" y="28" text-anchor="middle" class="text line1">$ su -c 'echo performance &gt; scaling_governor'</text>
-  <text x="50%" y="28" text-anchor="middle" class="text line2">Magisk modules that actually go deep</text>
-  <text x="50%" y="28" text-anchor="middle" class="text line3">sysfs • thermal tuning • shell scripting</text>
+<svg xmlns="http://w3.org" width="520" height="45" viewBox="0 0 520 45">
+  <text x="260" y="28" text-anchor="middle" font-family="monospace" font-size="16" font-weight="bold" fill="#ff2a85" opacity="0">
+    $ su -c 'echo performance &gt; scaling_governor'
+    <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.05;0.3;0.35;1" dur="9s" repeatCount="indefinite" />
+  </text>
+  <text x="260" y="28" text-anchor="middle" font-family="monospace" font-size="16" font-weight="bold" fill="#00f2fe" opacity="0">
+    Magisk modules that actually go deep
+    <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.35;0.4;0.65;0.7;1" dur="9s" repeatCount="indefinite" />
+  </text>
+  <text x="260" y="28" text-anchor="middle" font-family="monospace" font-size="16" font-weight="bold" fill="#a29bfe" opacity="0">
+    sysfs • thermal tuning • shell scripting
+    <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.7;0.75;0.95;1" dur="9s" repeatCount="indefinite" />
+  </text>
 </svg>
