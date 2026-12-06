@@ -1,4 +1,4 @@
-# winterxsenpai
+# wintersenpai
 <div align="center">
 
 # Hi there, I'm Wine (Wintersenpai) 👋
