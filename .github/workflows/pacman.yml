@@ -11,21 +11,18 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      # 1. PAC-MAN (SVG)
       - uses: abozanona/pacman-contribution-graph@main
         with:
           github_user_name: Wintersenpai
 
-      # 2. BOMBERMAN (GIF)
       - uses: iamRooney/contrib-blaster@main
         with:
           login: Wintersenpai
           github-token: ${{ secrets.GITHUB_TOKEN }}
-          animation: bomberman
+          animation: bomber
           output: gif
           output-path: dist
 
-      # 3. UPLOAD DUA-DUANYA
       - uses: crazy-max/ghaction-github-pages@v4
         with:
           target_branch: output
