@@ -1,87 +1,41 @@
-```text
-╔══════════════════════════════════════════════════════════════╗
-║                                                              ║
-║   ██╗    ██╗██╗███╗   ██╗███████╗                            ║
-║   ██║    ██║██║████╗  ██║██╔════╝                            ║
-║   ██║ █╗ ██║██║██╔██╗ ██║█████╗                              ║
-║   ██║███╗██║██║██║╚██╗██║██╔══╝                              ║
-║   ╚███╔███╔╝██║██║ ╚████║███████╗                            ║
-║    ╚══╝╚══╝ ╚═╝╚═╝  ╚═══╝╚══════╝                            ║
-║                                                              ║
-║   > Android System Modder • Magisk Tweaker • Shell Scripter  ║
-╚══════════════════════════════════════════════════════════════╝
-```
+![banner](https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=220&section=header&text=WINTER&fontSize=80&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Android%20System%20Tweaker&descAlignY=62)
 
-<div align="center">
+<p align="center">
+<img src="https://img.shields.io/github/followers/Wintersenpai?label=Followers&style=for-the-badge&color=6a5acd" />
+<img src="https://komarev.com/ghpvc/?username=Wintersenpai&label=Profile%20Views&color=6a5acd&style=for-the-badge" />
+</p>
 
-**`$ su -c 'echo performance > /sys/devices/system/cpu/cpu0/cpufreq/scaling_governor'`**  
-*`sysfs • thermal tuning • renderer optimization • zero bloat`*
-
-</div>
-
----
-
-### `> whoami`
-
-Most apps stop at the UI layer. Mine keep going, down through `/sys`, into kernel params and thermal zones, right where the device actually decides how fast it wants to be. Then I wrap all that power into lightweight Magisk modules for peak gaming and smooth daily usage.
+### > whoami
 
 ```rust
 struct Wintersenpai {
-    alias: &'static str,
-    role: &'static str,
-    playground: [&'static str; 3],
-    weapons: [&'static str; 4],
-    vibe: &'static str,
+    alias: "Wine",
+    role: "Android System Tweaker",
+    focus: ["Kernel Tuning", "Thermal Control", "Magisk Modules"],
+    device: "Infinix Hot 10s",
 }
 
-impl Wintersenpai {
-    fn new() -> Self {
-        Self {
-            alias: "Wine",
-            role: "Android System Tweaker",
-            playground: ["Magisk Modules", "Thermal Tuning", "Renderer Optimization"],
-            weapons: ["Shell / Bash", "Linux", "HTML5", "C / C++"],
-            vibe: "Low-level system tweaks, zero bloat.",
-        }
-    }
+### > ls ~/arsenal
 
-    fn status(&self) -> &str {
-        "Open to collab on open-source Android projects 🚀"
-    }
-}
-```
+**Languages:** Kotlin - C++ - Rust - Bash
+**Tools:** Android - Magisk - KernelSU - Termux - Git
 
----
+### > cat featured_projects.md
 
-### `> ls ~/arsenal`
+- Module-BoostGachor - Boost gaming, zero bloat
+- HeliosThermalKiller - Kill thermal throttling
+- Optimize-Renderer - Renderer optimization
+- recreate-Reyamf-project - Recreation project
 
-```bash
-├── languages/
-│   ├── Shell / Bash   [ System & Magisk Scripting ]
-│   ├── C / C++        [ Low-Level & Native Tweaks ]
-│   └── HTML5          [ Web & UI Structure ]
-└── tools/
-    ├── Android        [ Root, Kernel & Thermal Tuning ]
-    ├── Linux          [ CLI, Sysfs & Environment ]
-    └── Git / VSCode   [ Version Control & Development ]
-```
+### > top --user Wintersenpai
 
-</div>
+<p align="center">
+<img src="https://github-readme-stats.vercel.app/api?username=Wintersenpai&show_icons=true&theme=tokyonight&hide_border=true" width="48%" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Wintersenpai&layout=compact&theme=tokyonight&hide_border=true" width="48%" />
+</p>
 
----
+<p align="center">
+<img src="https://raw.githubusercontent.com/Wintersenpai/Wintersenpai/output/github-contribution-grid-snake.svg" />
+</p>
 
-### `> cat featured_projects.md`
-
-- **[Module-BoostGachor](https://github.com)** — Custom Magisk module to enhance Android performance & stability for heavy gaming.
-- **[HeliosThermalKiller](https://github.com)** — On-demand thermal disabling module via package name configuration.
-- **[Module-Optimize-Renderer](https://github.com)** — System tweaks to tune the Android rendering engine without limitations.
-- **[recreat-Reyamf-project](https://github.com)** — Custom fork of YAMF with personal system modifications.
-
----
-
-### `> ping wine`
-
-- **Telegram:** [@seekor_winter](https://t.me/seekor_winter)
-- **Discord:** [Join Server](https://discord.gg/SSbKgxc9s)
-- **TikTok:** [@winterxsenpai](https://tiktok.com)
-- **WhatsApp:** [Official Channel](https://whatsapp.com)
+<p align="center"><i>"I don't chase benchmarks. I build the tools that beat them."</i></p>
