@@ -3,6 +3,10 @@
 ![typing](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&pause=1000&color=A855F7&center=true&vCenter=true&width=600&lines=I+build+systems+that+don't+break.;Android+System+Tweaker.;Magisk+%2B+Kernel+%2B+Thermals+%2B+Apps.)
 
 <p align="center">
+<img src="https://raw.githubusercontent.com/Wintersenpai/Wintersenpai/main/assets/gachor-terminal.svg" width="90%" />
+</p>
+
+<p align="center">
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Wintersenpai&theme=tokyonight" width="48%" />
 </p>
 
