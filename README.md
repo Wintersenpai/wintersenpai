@@ -48,6 +48,19 @@ struct Wintersenpai {
 <img src="https://raw.githubusercontent.com/Wintersenpai/Wintersenpai/main/profile-3d-contrib/profile-night-rainbow.svg" width="90%" />
 </p>
 
+<div align="center">
+<table>
+<tr><td align="center">
+<h3>🪪 GACHOR ID CARD</h3>
+<img src="https://github.com/Wintersenpai.png" width="90" style="border-radius:50%"/>
+<br><b>WINTERSENPAI</b><br>
+<code>RANK: SULTAN KERNEL</code><br>
+<code>ID: GACHOR-001</code><br>
+<code>STATUS: VERIFIED ✅</code>
+</td></tr>
+</table>
+</div>
+
 <p align="center">
 <img src="https://raw.githubusercontent.com/Wintersenpai/Wintersenpai/output/github-contribution-grid-snake.svg" />
 </p>
