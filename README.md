@@ -30,4 +30,8 @@ struct Wintersenpai {
 
 ### > top --user Wintersenpai
 
+<p align="center">
+<img src="https://raw.githubusercontent.com/Wintersenpai/Wintersenpai/output/github-contribution-grid-snake.svg" />
+</p>
+
 <p align="center"><i>"I don't chase benchmarks. I build the tools that beat them."</i></p>
