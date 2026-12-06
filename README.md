@@ -41,6 +41,10 @@ struct Wintersenpai {
 ### > top --user Wintersenpai
 
 <p align="center">
+<img src="https://raw.githubusercontent.com/Wintersenpai/Wintersenpai/main/profile-3d-contrib/profile-night-rainbow.svg" width="90%" />
+</p>
+
+<p align="center">
 <img src="https://raw.githubusercontent.com/Wintersenpai/Wintersenpai/output/github-contribution-grid-snake.svg" />
 </p>
 
