@@ -14,7 +14,7 @@ struct Wintersenpai {
     focus: ["Kernel Tuning", "Thermal Control", "Magisk Modules"],
     device: "Infinix Hot 10s",
 }
-`
+```
 
 ### > ls ~/arsenal
 
