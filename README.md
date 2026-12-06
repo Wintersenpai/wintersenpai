@@ -68,6 +68,10 @@ struct Wintersenpai {
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Wintersenpai&theme=radical" width="400" />
 </p>
 
+<p align="center">
+<img src="https://raw.githubusercontent.com/Wintersenpai/Wintersenpai/output/github-contribution-grid-snake-dark.svg" width="100%" />
+</p>
+
 <div align="center">
 <table>
 <tr><td align="center">
