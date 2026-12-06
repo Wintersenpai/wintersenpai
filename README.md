@@ -87,18 +87,17 @@ struct Wintersenpai {
 ### `> top --user Wintersenpai`
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=Wintersenpai&theme=tokyonight&hide_border=true" width="49%" alt="GitHub Streak" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Wintersenpai&theme=tokyonight" width="49%" alt="GitHub Stats" />
+  <img src="https://streak-stats.demolab.com?user=Wintersenpai&theme=tokyonight&hide_border=true" height="175" alt="GitHub Streak" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Wintersenpai&theme=tokyonight" height="175" alt="GitHub Stats" />
 </p>
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Wintersenpai&theme=tokyonight" width="49%" alt="Profile Details" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Wintersenpai&theme=tokyonight" width="49%" alt="Top Languages" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Wintersenpai&theme=tokyonight" height="175" alt="Profile Details" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Wintersenpai&theme=tokyonight" height="175" alt="Top Languages" />
 </p>
 
 <br>
 
-<!-- CONTRIBUTION GRAPHS -->
 <p align="center">
   <img src="https://raw.githubusercontent.com/Wintersenpai/Wintersenpai/main/profile-3d-contrib/profile-night-rainbow.svg" width="90%" alt="3D Contrib" />
 </p>
@@ -109,10 +108,6 @@ struct Wintersenpai {
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Wintersenpai/Wintersenpai/output/pacman-contribution-graph.svg">
     <img alt="Pac-Man contribution graph" src="https://raw.githubusercontent.com/Wintersenpai/Wintersenpai/output/pacman-contribution-graph.svg" width="90%">
   </picture>
-</p>
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Wintersenpai/Wintersenpai/output/github-contribution-grid-snake.svg" width="90%" alt="Snake Animation" />
 </p>
 
 <br>
