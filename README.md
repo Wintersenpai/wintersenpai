@@ -115,7 +115,9 @@ struct Wintersenpai {
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/wakatime?username=Wintersenpai&theme=tokyonight&hide_border=true&layout=compact" alt="WakaTime Stats" />
+  <a href="https://wakatime.com/@b2488608-c711-428f-a9ab-95055549ae99">
+    <img src="https://wakatime.com/badge/user/b2488608-c711-428f-a9ab-95055549ae99.svg?style=for-the-badge&color=8b5cf6" alt="WakaTime Total Code Time" />
+  </a>
 </p>
 
 <p align="center">
