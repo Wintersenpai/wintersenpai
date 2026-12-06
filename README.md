@@ -141,6 +141,14 @@ struct Wintersenpai {
   </picture>
 </p>
 
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Wintersenpai/Wintersenpai/output/bomberman-contribution-graph-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Wintersenpai/Wintersenpai/output/bomberman-contribution-graph.svg">
+  <img alt="Bomberman contribution graph" src="https://raw.githubusercontent.com/Wintersenpai/Wintersenpai/output/bomberman-contribution-graph.svg">
+</picture>
+</p>
+
 <br>
 
 <!-- DEV QUOTE & FOOTER -->
