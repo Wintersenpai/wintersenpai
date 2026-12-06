@@ -118,6 +118,12 @@ struct Wintersenpai {
   <img src="https://github-readme-stats.vercel.app/api/wakatime?username=Wintersenpai&theme=tokyonight&hide_border=true&layout=compact" alt="WakaTime Stats" />
 </p>
 
+<p align="center">
+  <a href="https://spotify-github-profile.kittinanx.com/api/view?uid=31nmjbzd2nrxrycghtft5rz5brbm&redirect=true">
+    <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=31nmjbzd2nrxrycghtft5rz5brbm&cover_image=true&theme=novatorem&show_offline=true&background_color=1a1b26&interchange=true&profanity=true&hide_remaster=true&bar_color=a855f7&bar_color_cover=false" alt="spotify-github-profile" />
+  </a>
+</p>
+
 <br>
 
 <!-- CONTRIBUTION GRAPHS -->
