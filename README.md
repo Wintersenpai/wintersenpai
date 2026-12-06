@@ -66,6 +66,8 @@ impl Wintersenpai {
     └── Git / VSCode   [ Version Control & Development ]
 ```
 
+</div>
+
 ---
 
 ### `> cat featured_projects.md`
