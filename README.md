@@ -1,16 +1,19 @@
-```text
- __      __.__              
-/  \    /  \__| ____   ____  
-\   \/\/   /  |/    \_/ __ \ 
- \        /|  |   |  \  ___/ 
-  \__/\  / |__|___|  /\___  >
-       \/          \/     \/ 
-  [ Android Modder • System Tweaker ]
-```
-
 <div align="center">
 
-### `sysfs • magisk modules • shell`
+<!-- BANNER HEADER FUTURISTIK -->
+<img src="https://vercel.app" width="100%" />
+
+<!-- TEKS MENGETIK ANIMASI (TYPING SVG) -->
+<a href="https://github.com">
+  <img src="https://demolab.com" alt="Typing SVG" />
+</a>
+
+<br/>
+
+<!-- BADGE FUTURISTIK -->
+[![Followers](https://shields.io)](https://github.com)
+[![Repos](https://shields.io)](https://github.com)
+[![Platform](https://shields.io)](https://github.com)
 
 </div>
 
@@ -18,7 +21,7 @@
 
 ### `> whoami`
 
-Most users stop at the UI layer. I dive straight into `/sys` and system properties, right where the device decides how fast and smooth it runs. Then I wrap those tweaks into lightweight Magisk modules for peak gaming and daily performance.
+Most apps stop at the UI layer. Mine keep going, down through `/sys`, into kernel params and thermal zones, right where the device actually decides how fast it wants to be. Then I wrap all that power into lightweight Magisk modules for peak gaming and smooth daily usage.
 
 ```rust
 struct Wintersenpai {
@@ -35,13 +38,13 @@ impl Wintersenpai {
             alias: "Wine",
             role: "Android System Tweaker",
             playground: ["Magisk Modules", "Thermal Tuning", "Renderer Optimization"],
-            weapons: ["Shell / Bash", "Linux", "HTML", "Android Internals"],
+            weapons: ["Shell / Bash", "Linux", "HTML5", "C / C++"],
             vibe: "Low-level system tweaks, zero bloat.",
         }
     }
 
     fn status(&self) -> &str {
-        "Open to collab on Android & Magisk projects 🚀"
+        "Open to collab on open-source Android projects 🚀"
     }
 }
 ```
@@ -50,16 +53,25 @@ impl Wintersenpai {
 
 ### `> ls ~/arsenal`
 
-```bash
-├── languages/
-│   ├── Shell / Bash
-│   ├── HTML5
-│   └── C / C++
-└── tools/
-    ├── Android Internals & Magisk
-    ├── Linux Environment
-    └── Git & GitHub
-```
+<div align="center">
+
+**Languages & Scripting**  
+<br/>
+<img src="https://githubusercontent.com" width="42" height="42" /> &nbsp;&nbsp;
+<img src="https://githubusercontent.com" width="42" height="42" /> &nbsp;&nbsp;
+<img src="https://githubusercontent.com" width="42" height="42" /> &nbsp;&nbsp;
+<img src="https://githubusercontent.com" width="42" height="42" />
+
+<br/><br/>
+
+**Platform & Tools**  
+<br/>
+<img src="https://githubusercontent.com" width="42" height="42" /> &nbsp;&nbsp;
+<img src="https://githubusercontent.com" width="42" height="42" /> &nbsp;&nbsp;
+<img src="https://githubusercontent.com" width="42" height="42" /> &nbsp;&nbsp;
+<img src="https://githubusercontent.com" width="42" height="42" />
+
+</div>
 
 ---
 
@@ -72,9 +84,21 @@ impl Wintersenpai {
 
 ---
 
+### `> top --user Wintersenpai`
+
+<div align="center">
+  <img src="https://herokuapp.com" />
+</div>
+
+---
+
 ### `> ping wine`
 
-- **Telegram:** [@seekor_winter](https://t.me/seekor_winter)
-- **Discord:** [Join Server](https://discord.gg/SSbKgxc9s)
-- **TikTok:** [@winterxsenpai](https://tiktok.com)
-- **WhatsApp:** [Official Channel](https://whatsapp.com)
+<div align="center">
+
+[![GitHub](https://shields.io)](https://github.com)
+[![Telegram](https://shields.io)](https://t.me/seekor_winter)
+[![Discord](https://shields.io)](https://discord.gg/SSbKgxc9s)
+[![WhatsApp](https://shields.io)](https://whatsapp.com)
+
+</div>
