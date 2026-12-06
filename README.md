@@ -1,6 +1,6 @@
 ![banner](https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=220&section=header&text=WINTER&fontSize=80&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Android%20System%20Tweaker&descAlignY=62)
 
-![typing](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&pause=1000&color=A855F7&center=true&vCenter=true&width=600&lines=I+build+systems+that+don't+break.;Android+System+Tweaker.;Magisk+%2B+Kernel+%2B+Thermals.)
+![typing](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&pause=1000&color=A855F7&center=true&vCenter=true&width=600&lines=I+build+systems+that+don't+break.;Android+System+Tweaker.;Magisk+%2B+Kernel+%2B+Thermals+%2B+Apps.)
 
 <p align="center">
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Wintersenpai&theme=tokyonight" width="48%" />
