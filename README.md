@@ -1,8 +1,8 @@
 ![banner](https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=220&section=header&text=WINTER&fontSize=80&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Android%20System%20Tweaker&descAlignY=62)
 
 <p align="center">
-<img src="https://img.shields.io/github/followers/Wintersenpai?label=Followers&style=for-the-badge&color=6a5acd" />
-<img src="https://komarev.com/ghpvc/?username=Wintersenpai&label=Profile%20Views&color=6a5acd&style=for-the-badge" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Wintersenpai&theme=tokyonight" width="48%" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Wintersenpai&theme=tokyonight" width="48%" />
 </p>
 
 ### > whoami
