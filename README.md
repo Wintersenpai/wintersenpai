@@ -1,23 +1,8 @@
 <div align="center">
 
-<!-- BANNER HEADER FUTURISTIK (URL BERSIH) -->
-<img src="https://vercel.app" width="100%" />
+![Banner](./banner.svg)
 
-<!-- TEKS MENGETIK ANIMASI (URL AMAN DARI ERROR PROXY) -->
-<img src="./typing.svg" alt="Futuristic Typing" />
-
-<br/>
-
-<!-- BADGE FUTURISTIK -->
-<a href="https://github.com">
-  <img src="https://shields.io" />
-</a>
-<a href="https://github.com">
-  <img src="https://shields.io" />
-</a>
-<a href="https://github.com">
-  <img src="https://shields.io" />
-</a>
+![Typing](./typing.svg)
 
 </div>
 
