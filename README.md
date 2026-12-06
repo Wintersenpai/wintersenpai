@@ -1,19 +1,23 @@
 <div align="center">
 
-<!-- BANNER HEADER FUTURISTIK -->
+<!-- BANNER HEADER FUTURISTIK (URL BERSIH) -->
 <img src="https://vercel.app" width="100%" />
 
-<!-- TEKS MENGETIK ANIMASI (TYPING SVG) -->
-<a href="https://github.com">
-  <img src="https://demolab.com" alt="Typing SVG" />
-</a>
+<!-- TEKS MENGETIK ANIMASI (URL AMAN DARI ERROR PROXY) -->
+<img src="https://demolab.com" alt="Typing SVG" />
 
 <br/>
 
 <!-- BADGE FUTURISTIK -->
-[![Followers](https://shields.io)](https://github.com)
-[![Repos](https://shields.io)](https://github.com)
-[![Platform](https://shields.io)](https://github.com)
+<a href="https://github.com">
+  <img src="https://shields.io" />
+</a>
+<a href="https://github.com">
+  <img src="https://shields.io" />
+</a>
+<a href="https://github.com">
+  <img src="https://shields.io" />
+</a>
 
 </div>
 
@@ -87,7 +91,7 @@ impl Wintersenpai {
 ### `> top --user Wintersenpai`
 
 <div align="center">
-  <img src="https://herokuapp.com" />
+  <img src="https://demolab.com" />
 </div>
 
 ---
@@ -96,9 +100,17 @@ impl Wintersenpai {
 
 <div align="center">
 
-[![GitHub](https://shields.io)](https://github.com)
-[![Telegram](https://shields.io)](https://t.me/seekor_winter)
-[![Discord](https://shields.io)](https://discord.gg/SSbKgxc9s)
-[![WhatsApp](https://shields.io)](https://whatsapp.com)
+<a href="https://github.com">
+  <img src="https://shields.io" />
+</a>
+<a href="https://t.me/seekor_winter">
+  <img src="https://shields.io" />
+</a>
+<a href="https://discord.gg/SSbKgxc9s">
+  <img src="https://shields.io" />
+</a>
+<a href="https://whatsapp.com">
+  <img src="https://shields.io" />
+</a>
 
 </div>
