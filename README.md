@@ -35,3 +35,5 @@ struct Wintersenpai {
 </p>
 
 <p align="center"><i>"I don't chase benchmarks. I build the tools that beat them."</i></p>
+
+[footer](https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=footer)
