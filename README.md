@@ -41,7 +41,7 @@ struct Wintersenpai {
 </p>
 
 <p align="center">
-<img src="https://github-profile-trophy.vercel.app/?username=Wintersenpai&theme=tokyonight&row=1&column=6&margin-w=15" />
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=Wintersenpai&theme=tokyonight&hide_border=true" />
 </p>
 
 <p align="center"><i>"I don't chase benchmarks. I build the tools that beat them."</i></p>
