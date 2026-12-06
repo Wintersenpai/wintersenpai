@@ -82,7 +82,7 @@ Uptime : 24/7 ONLINE
 struct Wintersenpai {
     alias: "Wine",
     role: "Android System Tweaker",
-    focus: ["Kernel Tuning", "Thermal Control", "Magisk Modules", "Build App", "Build Website",]
+    focus: ["Kernel Tuning", "Thermal Control", "Magisk Modules", "Build App", "Build Website"]
     device: "Infinix Hot 10s",
 }
 ```
