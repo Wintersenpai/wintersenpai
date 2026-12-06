@@ -30,13 +30,4 @@ struct Wintersenpai {
 
 ### > top --user Wintersenpai
 
-<p align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=Wintersenpai&show_icons=true&theme=tokyonight&hide_border=true" width="48%" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Wintersenpai&layout=compact&theme=tokyonight&hide_border=true" width="48%" />
-</p>
-
-<p align="center">
-<img src="https://raw.githubusercontent.com/Wintersenpai/Wintersenpai/output/github-contribution-grid-snake.svg" />
-</p>
-
 <p align="center"><i>"I don't chase benchmarks. I build the tools that beat them."</i></p>
