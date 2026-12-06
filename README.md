@@ -55,25 +55,16 @@ impl Wintersenpai {
 
 ### `> ls ~/arsenal`
 
-<div align="center">
-
-**Languages & Scripting**  
-<br/>
-<img src="https://githubusercontent.com" width="42" height="42" /> &nbsp;&nbsp;
-<img src="https://githubusercontent.com" width="42" height="42" /> &nbsp;&nbsp;
-<img src="https://githubusercontent.com" width="42" height="42" /> &nbsp;&nbsp;
-<img src="https://githubusercontent.com" width="42" height="42" />
-
-<br/><br/>
-
-**Platform & Tools**  
-<br/>
-<img src="https://githubusercontent.com" width="42" height="42" /> &nbsp;&nbsp;
-<img src="https://githubusercontent.com" width="42" height="42" /> &nbsp;&nbsp;
-<img src="https://githubusercontent.com" width="42" height="42" /> &nbsp;&nbsp;
-<img src="https://githubusercontent.com" width="42" height="42" />
-
-</div>
+```bash
+├── languages/
+│   ├── Shell / Bash   [ System & Magisk Scripting ]
+│   ├── C / C++        [ Low-Level & Native Tweaks ]
+│   └── HTML5          [ Web & UI Structure ]
+└── tools/
+    ├── Android        [ Root, Kernel & Thermal Tuning ]
+    ├── Linux          [ CLI, Sysfs & Environment ]
+    └── Git / VSCode   [ Version Control & Development ]
+```
 
 ---
 
