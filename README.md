@@ -4,10 +4,7 @@
 # Hi there, I'm Wine (Wintersenpai) 👋
 **Android Modder | Magisk Module Developer | System Tweaker**
 
-[![Telegram](https://shields.io)](https://t.me/seekor_winter)
-[![Discord](https://shields.io)](https://discord.gg/SSbKgxc9s)
-[![TikTok](https://shields.io)](https://tiktok.com)
-[![WhatsApp](https://shields.io)](https://whatsapp.com)
+[Telegram](https://t.me/seekor_winter) • [Discord](https://discord.gg/SSbKgxc9s) • [TikTok](https://tiktok.com) • [WhatsApp Channel](https://whatsapp.com)
 
 </div>
 
@@ -23,13 +20,7 @@ I am a developer and Android enthusiast based in Jakarta, Indonesia. I love expl
 ---
 
 ### 🛠️ Tech & Tools
-<p align="left">
-  <img src="https://shields.io" />
-  <img src="https://shields.io" />
-  <img src="https://shields.io" />
-  <img src="https://shields.io" />
-  <img src="https://shields.io" />
-</p>
+`Android` • `Shell Script (Bash)` • `Linux` • `HTML5` • `Git`
 
 ---
 
@@ -38,11 +29,3 @@ I am a developer and Android enthusiast based in Jakarta, Indonesia. I love expl
 - **[HeliosThermalKiller](https://github.com)** — On-demand thermal disabling module via package name configuration.
 - **[Module-Optimize-Renderer](https://github.com)** — System tweaks to tune the Android rendering engine.
 - **[recreat-Reyamf-project](https://github.com)** — Custom fork of YAMF with personal modifications.
-
----
-
-### 📊 GitHub Stats
-<div align="center">
-  <img height="180em" src="https://vercel.app" />
-  <img height="180em" src="https://vercel.app" />
-</div>
