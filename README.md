@@ -4,7 +4,7 @@
 
 <p align="center">
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Wintersenpai&theme=tokyonight" width="48%" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Wintersenpai&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" width="48%" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Wintersenpai&theme=tokyonight" width="48%" />
 </p>
 
 ### > whoami
