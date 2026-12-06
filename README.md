@@ -48,6 +48,16 @@ struct Wintersenpai {
 <img src="https://raw.githubusercontent.com/Wintersenpai/Wintersenpai/main/profile-3d-contrib/profile-night-rainbow.svg" width="90%" />
 </p>
 
+<!-- GACHOR SUMMARY CARDS - BALES DENDAM -->
+<p align="center">
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Wintersenpai&theme=radical" width="400" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Wintersenpai&theme=radical" width="400" />
+</p>
+<p align="center">
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Wintersenpai&theme=radical" width="400" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Wintersenpai&theme=radical" width="400" />
+</p>
+
 <div align="center">
 <table>
 <tr><td align="center">
