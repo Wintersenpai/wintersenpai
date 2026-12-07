@@ -27,6 +27,16 @@ jobs:
           output: gif
           output-path: dist/bomber.gif
 
+      - name: Generate Tetris
+        uses: iamRooney/contrib-blaster@main
+        continue-on-error: true
+        with:
+          login: Wintersenpai
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          animation: tetris
+          output: gif
+          output-path: dist/tetris.gif
+
       - name: Generate Snake
         uses: Platane/snk/svg-only@v3
         continue-on-error: true
