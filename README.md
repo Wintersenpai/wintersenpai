@@ -149,6 +149,8 @@ struct Wintersenpai {
   <img src="https://raw.githubusercontent.com/Wintersenpai/Wintersenpai/output/bomber.gif" alt="Bomberman contribution graph" width="100%">
 </p>
 
+<img src="https://raw.githubusercontent.com/Wintersenpai/Wintersenpai/output/tetris.gif" alt="Tetris" />
+
 <br>
 
 <!-- DEV QUOTE & FOOTER -->
