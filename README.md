@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://github.com/Wintersenpai">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=A855F7&center=true&vCenter=true&width=600&lines=I+build+systems+that+don't+break.;Android+System+Tweaker.;Magisk+%2B+Kernel+%2B+Thermals+%2B+Apps." alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=A855F7&center=true&vCenter=true&width=600&lines=I+build+systems+that+don't+break.;Android+System+Tweaker.;Magisk+%2B+Kernel+%2B+Thermals+%2B+Apps+%2B+Website." alt="Typing SVG" />
   </a>
 </p>
 
