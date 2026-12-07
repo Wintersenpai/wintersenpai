@@ -12,10 +12,12 @@ jobs:
       - uses: actions/checkout@v4
 
       - uses: abozanona/pacman-contribution-graph@main
+        continue-on-error: true
         with:
           github_user_name: Wintersenpai
 
       - uses: iamRooney/contrib-blaster@main
+        continue-on-error: true
         with:
           login: Wintersenpai
           github-token: ${{ secrets.GITHUB_TOKEN }}
@@ -23,9 +25,19 @@ jobs:
           output: gif
           output-path: dist/bomber.gif
 
+      - name: Cek file hasil
+        run: |
+          ls -R dist || echo "dist kosong"
+          # Kalo dist kosong, bikin file dummy biar gak nimpa output dengan kosong
+          if [ ! -f dist/bomber.gif ] && [ ! -f dist/pacman-contribution-graph.svg ]; then
+            echo "SEMUA GAME GAGAL, STOP Biar gak ngehapus output lama"
+            exit 1
+          fi
+
       - uses: crazy-max/ghaction-github-pages@v4
         with:
           target_branch: output
           build_dir: dist
+          keep_history: true
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
