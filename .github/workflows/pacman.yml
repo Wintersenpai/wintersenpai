@@ -28,15 +28,17 @@ jobs:
           output-path: dist/bomber.gif
 
       - name: Generate Tetris
-        uses: iamRooney/contrib-blaster@main
         continue-on-error: true
-        with:
-          login: Wintersenpai
-          github-token: ${{ secrets.GITHUB_TOKEN }}
-          animation: tetris
-          output: gif
-          output-path: dist/tetris.gif
-
+        run: |
+          git clone https://github.com/debba/gh-contributions-tetris-gif-maker.git tetris-maker
+          cd tetris-maker
+          pip install -r requirements.txt
+          python main.py --username Wintersenpai --year 2026
+          mkdir -p ../dist
+          # file hasilnya biasanya namanya Wintersenpai.gif / tetris.gif, kita cari aja
+          find . -name "*.gif" -exec cp {} ../dist/tetris.gif \;
+          ls -lh ../dist/
+          
       - name: Generate Snake
         uses: Platane/snk/svg-only@v3
         continue-on-error: true
